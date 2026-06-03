@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TypoRace Voice</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/game.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Title Screen -->
+    <div id="title-screen" class="screen">
+      <h1 class="game-title">TypoRace Voice</h1>
+      <p class="subtitle">Race to transcribe voice memos!</p>
+      <button id="start-btn" class="btn">START GAME</button>
+    </div>
+
+    <!-- Game Screen -->
+    <div id="game-screen" class="screen hidden">
+      <div id="score-area">
+        <span id="wpm-display">WPM: 0</span>
+        <span id="accuracy-display">Accuracy: 100%</span>
+      </div>
+      <div id="phrase-box">
+        <p id="phrase-text"></p>
+      </div>
+      <input type="text" id="typing-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" disabled>
+      <div id="players-progress"></div>
+    </div>
+
+    <!-- Game Over Overlay -->
+    <div id="gameover-overlay" class="overlay hidden">
+      <div class="overlay-content">
+        <h2>Game Over!</h2>
+        <p>Your WPM: <span id="final-wpm"></span></p>
+        <p>Accuracy: <span id="final-accuracy"></span></p>
+        <p>Enter your initials:</p>
+        <input type="text" id="initials-input" maxlength="3" class="initials-field">
+        <button id="submit-score-btn" class="btn">Submit Score</button>
+        <button id="play-again-btn" class="btn hidden">Play Again</button>
+        <div id="leaderboard"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/game.js"></script>
+</body>
+</html>
+<!-- good enough -->
