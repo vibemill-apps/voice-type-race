@@ -1,0 +1,220 @@
+/* TypoRace Voice - Retro Aesthetic */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #00ff41;
+  font-family: 'Press Start 2P', monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+#app {
+  width: 100%;
+  max-width: 800px;
+  text-align: center;
+}
+
+.screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.game-title {
+  font-size: 2rem;
+  text-shadow: 0 0 10px #00ff41;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 0.8rem;
+  color: #aaaaaa;
+}
+
+.btn {
+  background: #00ff41;
+  color: #0a0a0a;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 1rem;
+  padding: 15px 30px;
+  border: none;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: 0.2s;
+  margin: 10px;
+}
+
+.btn:hover {
+  background: #00cc33;
+  box-shadow: 0 0 15px #00ff41;
+}
+
+#score-area {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-size: 0.7rem;
+  margin-bottom: 10px;
+}
+
+#phrase-box {
+  background: #111;
+  border: 2px solid #00ff41;
+  padding: 20px;
+  width: 100%;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#phrase-text {
+  font-size: 1.2rem;
+  word-break: break-word;
+  line-height: 1.6;
+}
+
+#typing-input {
+  background: #111;
+  border: 2px solid #00ff41;
+  color: #00ff41;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 1rem;
+  padding: 10px;
+  width: 100%;
+  outline: none;
+}
+
+#typing-input:focus {
+  box-shadow: 0 0 10px #00ff41;
+}
+
+#players-progress {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.player-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.6rem;
+}
+
+.player-name {
+  width: 120px;
+  text-align: right;
+  color: #aaaaaa;
+}
+
+.progress-bar-container {
+  flex: 1;
+  height: 20px;
+  background: #222;
+  border: 1px solid #00ff41;
+  position: relative;
+}
+
+.progress-bar {
+  height: 100%;
+  background: #00ff41;
+  transition: width 0.3s;
+}
+
+.player-info {
+  width: 100px;
+  text-align: left;
+  color: #aaaaaa;
+}
+
+.done .player-name,
+.done .player-info {
+  color: #ffcc00;
+}
+
+.done .progress-bar {
+  background: #ffcc00;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.overlay-content {
+  background: #111;
+  border: 2px solid #00ff41;
+  padding: 30px;
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+}
+
+.overlay-content h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.overlay-content p {
+  font-size: 0.8rem;
+  margin: 10px 0;
+}
+
+.initials-field {
+  background: #111;
+  border: 2px solid #00ff41;
+  color: #00ff41;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 1.5rem;
+  width: 80px;
+  text-align: center;
+  padding: 5px;
+  text-transform: uppercase;
+}
+
+#leaderboard {
+  margin-top: 20px;
+  text-align: left;
+  font-size: 0.6rem;
+}
+
+#leaderboard h3 {
+  font-size: 0.8rem;
+  margin-bottom: 10px;
+}
+
+#leaderboard ol {
+  list-style-position: inside;
+  padding: 0;
+}
+
+#leaderboard li {
+  margin: 5px 0;
+  color: #cccccc;
+}
